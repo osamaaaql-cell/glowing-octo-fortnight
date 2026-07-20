@@ -32,4 +32,3 @@ Install dev dependencies and run tests:
 python -m pip install -r dev-requirements.txt
 pytest -q
 ```
-
